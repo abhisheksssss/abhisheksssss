@@ -8,7 +8,7 @@
 </div>
 
 
-## ✨ About Me
+## About Me
 
 <div align="center">
 <div style="height: 2px; background: linear-gradient(90deg, #1e40af, #3b82f6, #1e40af); width: 100%; margin: 20px 0; border-radius: 10px;"></div>
@@ -23,7 +23,7 @@ I'm a passionate **Full Stack Developer** who loves turning ideas into reality t
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -39,7 +39,7 @@ I'm a passionate **Full Stack Developer** who loves turning ideas into reality t
   <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </div>
 
-### **⚡ Backend**
+### ** Backend**
 <div>
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma" />
 </div>
@@ -64,7 +64,7 @@ I'm a passionate **Full Stack Developer** who loves turning ideas into reality t
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </div>
 
-### **🔮 Real-time & AI**
+### ** Real-time & AI**
 <div>
   <img src="https://skillicons.dev/icons?i=socketio,graphql,redis" />
 </div>
@@ -80,25 +80,25 @@ I'm a passionate **Full Stack Developer** who loves turning ideas into reality t
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
-### 📈 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=abhisheksssss&show_icons=true&count_private=true&theme=radical&bg_color=0d1117&title_color=f97316&icon_color=8b5cf6&hide_border=true&border_radius=15" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheksssss&layout=compact&theme=radical&bg_color=0d1117&title_color=f97316&hide_border=true&border_radius=15" height="165" alt="Top Languages" />
 </p>
 
-### 🔥 GitHub Streak
+### GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=abhisheksssss&theme=radical&hide_border=true&border_radius=15&background=0D1117&fire=ec4899" width="60%" alt="GitHub Streak" />
 </p>
 
 
-### 📊 Contribution Graph
+### Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhisheksssss&theme=tokyo-night&bg_color=0d1117&color=8b5cf6&line=f97316&point=ec4899&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
@@ -108,13 +108,13 @@ I'm a passionate **Full Stack Developer** who loves turning ideas into reality t
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Trophies
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=abhisheksssss&theme=radical&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies" />
 </div>
 
-## 📫 Let's Connect
+## Let's Connect
 
 <div align="center">
 
@@ -136,7 +136,7 @@ I'm a passionate **Full Stack Developer** who loves turning ideas into reality t
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:ec4899&height=120&section=footer&animation=fadeIn" />
 
 
-**Thanks for visiting!** ✨
+**Thanks for visiting!** 
 
 
 </div>
