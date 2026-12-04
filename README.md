@@ -1,144 +1,54 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:3b82f6&height=220&section=header&text=Abhishek%20Sahu&fontSize=46&fontColor=ffffff&fontAlign=24&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=18&descAlign=24&descAlignY=60&animation=fadeIn" width="100%" alt="Abhishek Sahu, Full Stack Developer and AI Enthusiast" />
 
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3B82F6&width=600&vCenter=true&lines=Building+scalable+web+applications;Creating+autonomous+AI+agents;Open+Source+Contributor;Exploring+large+language+models)](https://github.com/abhisheksssss)
 
-<!-- Animated Header -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient:linear,0,1e40af,3b82f6&height=240&section=header&fontSize=46&fontAlignY=40&fontColor=ffffff&animation=fadeIn&text=Abhishek%20Sahu&desc=Full%20Stack%20Developer&descAlignY=68&descSize=20&descColor=60a5fa" />
-   <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:ec4899&height=280&section=header&fontSize=42&fontAlignY=40&animation=twinkling&fontColor=ffffff&text=👋%20Hey%20There!%20I'm%20Abhishek%20&desc=Full%20Stack%20Developer%20%20&descAlignY=68&descSize=22&descColor=fbbf24" /> -->
-  <!-- Profile Views Counter -->
-</div>
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-sahu-58400a333/)
+[![Email](https://img.shields.io/badge/Email-1E40AF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheks97521@gmail.com)
 
 ## About Me
 
-<div align="center">
-<div style="height: 2px; background: linear-gradient(90deg, #1e40af, #3b82f6, #1e40af); width: 100%; margin: 20px 0; border-radius: 10px;"></div>
-</div>
+I turn ideas into working products, from **real-time web applications** to **AI agents** and a **GPT-style model built from scratch**.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mishmanners/MishManners/main/mish-manners-lobster.gif" alt="Coding GIF" width="300" />
-
-I'm a passionate **Full Stack Developer** who loves turning ideas into reality through code. With expertise in modern web technologies, I specialize in building **scalable applications** that provide exceptional user experiences.
-
-</div>
-
----
+- **Building:** Full-stack applications and LLM-powered developer tools 
+- **Foundations:** Data Structures, Algorithms, Machine Learning, Deep Learning and NLP
 
 ## Tech Stack
 
-<div align="center">
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,python,js,ts" height="40" alt="C++, Python, JavaScript, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="40" alt="React, Next.js, Tailwind CSS, HTML, CSS" /> <img src="https://cdn.simpleicons.org/shadcnui/000000/ffffff" height="40" alt="shadcn/ui" title="shadcn/ui" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,prisma" height="40" alt="Node.js, Express, GraphQL, Prisma" /> <img src="https://cdn.simpleicons.org/socketdotio/010101/ffffff" height="40" alt="Socket.IO" title="Socket.IO" /><br/>WebRTC |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" height="40" alt="MongoDB, PostgreSQL, Redis" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn" height="40" alt="PyTorch, scikit-learn" /> <img src="https://cdn.simpleicons.org/numpy/013243/4DABCF" height="40" alt="NumPy" title="NumPy" /> <img src="https://cdn.simpleicons.org/pandas/150458/ffffff" height="40" alt="Pandas" title="Pandas" /> <img src="https://cdn.simpleicons.org/langchain/1C3C3C/7FC8FF" height="40" alt="LangChain" title="LangChain" /> <img src="https://cdn.simpleicons.org/langgraph/1C3C3C/7FC8FF" height="40" alt="LangGraph" title="LangGraph" /><br/>RAG |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,postman" height="40" alt="Git, GitHub, GitHub Actions, Docker, AWS, Postman" /> |
 
-### **🌐 Frontend**
-<div>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind" />
-</div>
+## Featured Projects
 
-<div>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</div>
+### [Scraplet](https://github.com/abhisheksssss/Scraplet): Autonomous AI Assistant for the CLI
 
-### ** Backend**
-<div>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma" />
-</div>
+`Python` `LangGraph` `LangChain` `Ollama` `ChromaDB` `Docker`
 
-<div>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</div>
+- Reasons through software tasks, generates code, manages files and runs commands
+- Executes code in an isolated sandbox and keeps memory across sessions
+- Supports web search, browser automation and DOCX/PPTX generation
 
-### **🔧 Tools & DevOps**
-<div>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,aws,postman" />
-</div>
+### [GPT Lite](https://github.com/abhisheksssss/GPT-Lite): Custom Large Language Model
 
-<div>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</div>
+`Python` `PyTorch` `NumPy` `Tiktoken` `PEFT`
 
-### ** Real-time & AI**
-<div>
-  <img src="https://skillicons.dev/icons?i=socketio,graphql,redis" />
-</div>
-
-<div>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-00BFA5?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-4B0082?style=for-the-badge&logo=openai&logoColor=white" />
-</div>
-
-</div>
-
----
+- GPT-style transformer built from scratch with multi-head self-attention
+- Initialized with GPT-2 Medium weights (355M parameters)
+- Fine-tuned for instruction following on the OASST1 dataset
 
 ## GitHub Analytics
 
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=abhisheksssss&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheksssss&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-### GitHub Stats
+<img src="https://streak-stats.demolab.com?user=abhisheksssss&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhisheksssss&show_icons=true&count_private=true&theme=radical&bg_color=0d1117&title_color=f97316&icon_color=8b5cf6&hide_border=true&border_radius=15" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheksssss&layout=compact&theme=radical&bg_color=0d1117&title_color=f97316&hide_border=true&border_radius=15" height="165" alt="Top Languages" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhisheksssss&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Contribution graph" />
 
-### GitHub Streak
+![Contribution snake](https://raw.githubusercontent.com/abhisheksssss/abhisheksssss/output/github-contribution-grid-snake-dark.svg)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhisheksssss&theme=radical&hide_border=true&border_radius=15&background=0D1117&fire=ec4899" width="60%" alt="GitHub Streak" />
-</p>
-
-
-### Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhisheksssss&theme=tokyo-night&bg_color=0d1117&color=8b5cf6&line=f97316&point=ec4899&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-</p>
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abhisheksssss&theme=radical&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies" />
-</div>
-
-## Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-sahu-58400a333/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheks97521@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhisheksahu)
-
-
-</div>
-
---
-
-<div align="center">
-  
-<!-- Working Snake Animation -->
-![Snake Animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
-
-<!-- Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:ec4899&height=120&section=footer&animation=fadeIn" />
-
-
-**Thanks for visiting!** 
-
-
-</div>
-
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:3b82f6&height=110&section=footer" width="100%" alt="" />
